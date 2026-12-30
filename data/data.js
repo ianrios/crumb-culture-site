@@ -74,3 +74,12 @@ export const links = [
         icon: '',
     }
 ]
+
+export const infoLinks = [{
+    name: "Terms Of Use",
+    url: "https://firebase.google.com/terms"
+},
+{
+    name: "Privacy Policy",
+    url: "https://firebase.google.com/policies/analytics"
+}]
